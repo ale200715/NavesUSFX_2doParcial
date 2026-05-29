@@ -11,6 +11,7 @@
 #include "Engine/CollisionProfile.h"
 #include "Engine/StaticMesh.h"
 #include "Kismet/GameplayStatics.h"
+#include "ArmaFactory.h"
 #include "Sound/SoundBase.h"
 
 const FName ANavesUSFX2026Pawn::MoveForwardBinding("MoveForward");
@@ -20,6 +21,7 @@ const FName ANavesUSFX2026Pawn::FireRightBinding("FireRight");
 
 ANavesUSFX2026Pawn::ANavesUSFX2026Pawn()
 {	
+	MyArma = nullptr;
 	static ConstructorHelpers::FObjectFinder<UStaticMesh> ShipMesh(TEXT("/Game/TwinStick/Meshes/TwinStickUFO.TwinStickUFO"));
 	// Create the mesh component
 	ShipMeshComponent = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("ShipMesh"));
@@ -61,6 +63,11 @@ void ANavesUSFX2026Pawn::SetupPlayerInputComponent(class UInputComponent* Player
 	PlayerInputComponent->BindAxis(MoveRightBinding);
 	PlayerInputComponent->BindAxis(FireForwardBinding);
 	PlayerInputComponent->BindAxis(FireRightBinding);
+
+	PlayerInputComponent->BindAction("ArmaNormal", IE_Pressed, this,
+		&ANavesUSFX2026Pawn::CambiarArmaNormal);
+	PlayerInputComponent->BindAction("ArmaMisil", IE_Pressed, this,
+		&ANavesUSFX2026Pawn::CambiarArmaMisil);
 }
 
 void ANavesUSFX2026Pawn::Tick(float DeltaSeconds)
@@ -114,12 +121,25 @@ void ANavesUSFX2026Pawn::FireShot(FVector FireDirection)
 			UWorld* const World = GetWorld();
 			if (World != nullptr)
 			{
-				// spawn the projectile
-				World->SpawnActor<ANavesUSFX2026Projectile>(SpawnLocation, FireRotation);
+				// =======================================================================
+				// MODIFICACIÓN CON EL PATRÓN DE DISEÑO (FACTORY METHOD)
+				// =======================================================================
+				if (MyArma != nullptr)
+				{
+					// La nave le delega a la fábrica la creación física del proyectil
+					MyArma->Disparar(World, SpawnLocation, FireRotation);
+				}
+				else
+				{
+					// COMPORTAMIENTO POR DEFECTO ORIGINAL (Sin asignar el puntero a MyArma)
+					World->SpawnActor<ANavesUSFX2026Projectile>(SpawnLocation, FireRotation);
+				}
+				// =======================================================================
 			}
 
 			bCanFire = false;
-			World->GetTimerManager().SetTimer(TimerHandle_ShotTimerExpired, this, &ANavesUSFX2026Pawn::ShotTimerExpired, FireRate);
+			// Nota: Asegúrate de que use GetWorld()->GetTimerManager() si daba problemas compilando solo con World
+			GetWorld()->GetTimerManager().SetTimer(TimerHandle_ShotTimerExpired, this, &ANavesUSFX2026Pawn::ShotTimerExpired, FireRate);
 
 			// try and play the sound if specified
 			if (FireSound != nullptr)
@@ -137,3 +157,31 @@ void ANavesUSFX2026Pawn::ShotTimerExpired()
 	bCanFire = true;
 }
 
+void ANavesUSFX2026Pawn::SetArma(CArma* NuevaArma)
+{
+	if (MyArma) delete MyArma;
+	MyArma = NuevaArma;
+}
+
+ANavesUSFX2026Pawn::~ANavesUSFX2026Pawn()
+{
+	if (MyArma)
+	{
+		delete MyArma;
+		MyArma = nullptr;
+	}
+}
+
+void ANavesUSFX2026Pawn::CambiarArmaNormal()
+{
+	SetArma(new CArmaNormal());
+	GEngine->AddOnScreenDebugMessage(-1, 2.f, FColor::Cyan,
+		TEXT("Arma cambiada: Bala Normal (rapida)"));
+}
+
+void ANavesUSFX2026Pawn::CambiarArmaMisil()
+{
+	SetArma(new CArmaMisil());
+	GEngine->AddOnScreenDebugMessage(-1, 2.f, FColor::Orange,
+		TEXT("Arma cambiada: Misil (lento, devastador)"));
+}

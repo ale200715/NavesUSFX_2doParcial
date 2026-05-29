@@ -1,23 +1,46 @@
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026GameMode.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
-C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Pawn.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\GeneradorLaberinto.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bloque.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bonus.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAnimal.generated.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\ObstaculoFactory.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bloque.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\BloqueMetalico.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BloqueMetalico.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\BloqueMadera.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BloqueMadera.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\BloqueConcreto.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\BloqueConcreto.generated.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026GameMode.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\ArmaFactory.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\AProyectilNormal.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Projectile.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Projectile.generated.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\AProyectilNormal.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\AProyectilMisil.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\AProyectilMisil.generated.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Pawn.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\GeneradorLaberinto.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bonus.generated.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/GameplayStatics.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/KismetSystemLibrary.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\KismetSystemLibrary.generated.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Sound/DialogueTypes.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\DialogueTypes.generated.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet\GameplayStaticsTypes.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStaticsTypes.generated.h
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStatics.generated.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAnimal.generated.h

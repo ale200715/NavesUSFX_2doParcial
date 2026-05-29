@@ -1,0 +1,5 @@
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\AmigoBasico.h
+D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\Decorador.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Decorador.generated.h
+D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\AmigoBasico.generated.h

@@ -5,12 +5,15 @@
 #include "GeneradorLaberinto.h"
 #include "Engine/World.h"
 #include "Bloque.h"
-#include "Bonus.h" // Agrega esta l�nea al inicio del archivo para incluir la definici�n completa de ABonus
+#include "Bonus.h" // Agrega esta l�nea al inicio del archivo para incluir la definici�n completa de ABonus
+#include "ArmaFactory.h"
+#include "Kismet/GameplayStatics.h"
 #include "EnemigoAnimal.h"
 
 
 ANavesUSFX2026GameMode::ANavesUSFX2026GameMode()
 {
+    PrimaryActorTick.bCanEverTick = true;
 	// set default pawn class to our character class
 	DefaultPawnClass = ANavesUSFX2026Pawn::StaticClass();
     GeneradorLaberintoInstancia = CreateDefaultSubobject<AGeneradorLaberinto>(TEXT("GeneradorLaberinto"));
@@ -20,58 +23,22 @@ ANavesUSFX2026GameMode::ANavesUSFX2026GameMode()
 
 void ANavesUSFX2026GameMode::BeginPlay()
 {
-	Super::BeginPlay();
-	
-	
-    if (!GetWorld())
+    Super::BeginPlay();
+    // Usamos timer para esperar un frame antes de equipar
+    GetWorldTimerManager().SetTimerForNextTick(this,
+        &ANavesUSFX2026GameMode::EquiparArmaInicial);
+    // 1. Buscamos a la nave del jugador en el mapa
+    ANavesUSFX2026Pawn* Jugador = Cast<ANavesUSFX2026Pawn>(UGameplayStatics::GetPlayerPawn(GetWorld(), 0));
+
+    if (Jugador)
     {
-        UE_LOG(LogTemp, Error, TEXT("GameMode: World no valido."));
-        return;
+        // 2. Mediante el GameMode le asignamos el Arma Normal al empezar
+        GEngine->AddOnScreenDebugMessage(-1, 5.f, FColor::Green, TEXT("GameMode: Equipando Arma Normal a la nave."));
+        Jugador->SetArma(new CArmaNormal());
+
+        // 3. Si quisieras probar el misil, descomentas esta línea y comentas la de arriba:
+        // Jugador->SetArma(new CArmaMisil());
     }
-
-    /*
-    if (!GeneradorLaberintoClass)
-    {
-        UE_LOG(LogTemp, Warning, TEXT("GameMode: LaberintoGeneradorClass no esta asignada."));
-        return;
-    }*/
-
-    FVector PosicionSpawn = FVector::ZeroVector;
-    FRotator RotacionSpawn = FRotator::ZeroRotator;
-
-    /*FActorSpawnParameters SpawnParams;
-    SpawnParams.Owner = this;
-    SpawnParams.SpawnCollisionHandlingOverride =
-        ESpawnActorCollisionHandlingMethod::AlwaysSpawn;*/
-
-    GeneradorLaberintoInstancia = GetWorld()->SpawnActor<AGeneradorLaberinto>(
-        AGeneradorLaberinto::StaticClass(),
-        PosicionSpawn,
-        RotacionSpawn);
-
-    if (GeneradorLaberintoInstancia)
-    {
-        UE_LOG(LogTemp, Warning, TEXT("GameMode: ALaberintoGenerador creado correctamente."));
-    }
-    else
-    {
-        UE_LOG(LogTemp, Error, TEXT("GameMode: No se pudo crear ALaberintoGenerador."));
-    }
-    //GeneradorLaberintoInstancia->CrearBloquesEnEscena();
-
-    //GeneradorLaberintoInstancia->ClasificarBloquesPorSector();
-
-    for(int i = 0; i < 30; i++)
-    {
-        ABonus* BonusActual = ABonus::GetInstancia(GetWorld());
-        UE_LOG(LogTemp, Warning, TEXT("GameMode: Bloque %d en posicion (%f, %f, %f)"), i, BonusActual->GetActorLocation().X, BonusActual->GetActorLocation().Y, BonusActual->GetActorLocation().Z);
-	}
-
-	AEnemigoAnimal* EnemigoActual = GetWorld()->SpawnActor<AEnemigoAnimal>(
-        AEnemigoAnimal::StaticClass(),
-        FVector::ZeroVector,
-        FRotator::ZeroRotator
-    );
 
 }
 
@@ -79,5 +46,57 @@ void ANavesUSFX2026GameMode::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 
+    TiempoAcumuladoObstaculos += DeltaTime;
+
+    if (TiempoAcumuladoObstaculos >= IntervaloSpawnObstaculos)
+    {
+        TiempoAcumuladoObstaculos = 0.f;
+        SpawnObstaculoAleatorio();
+    }
+
 }
 
+void ANavesUSFX2026GameMode::EquiparArmaInicial()
+{
+    ANavesUSFX2026Pawn* Jugador = Cast<ANavesUSFX2026Pawn>(
+        UGameplayStatics::GetPlayerPawn(GetWorld(), 0));
+
+    if (Jugador)
+    {
+        GEngine->AddOnScreenDebugMessage(-1, 5.f, FColor::Green,
+            TEXT("GameMode: Equipando Arma Normal a la nave."));
+        Jugador->SetArma(new CArmaNormal());
+    }
+    else
+    {
+        GEngine->AddOnScreenDebugMessage(-1, 5.f, FColor::Red,
+            TEXT("GameMode: ERROR - No se encontro el jugador."));
+    }
+}
+
+
+void ANavesUSFX2026GameMode::SpawnObstaculoAleatorio()
+{
+    // Posición aleatoria en el área de juego
+    FVector Ubicacion(
+        FMath::RandRange(-RadioSpawn, RadioSpawn), FMath::RandRange(-RadioSpawn, RadioSpawn),200.f
+    );
+
+    // El GameMode elige la fábrica — no sabe qué bloque concreto se creará
+    int32 Tipo = FMath::RandRange(0, 2);
+    CObstaculoFactory* Factory = nullptr;
+
+    switch (Tipo)
+    {
+    case 0: Factory = new CFactoryBloqueMetalico(); break;
+    case 1: Factory = new CFactoryBloqueMadera();   break;
+    case 2: Factory = new CFactoryBloqueConcreto(); break;
+    }
+
+    if (Factory)
+    {
+        Factory->CrearYMostrar(GetWorld(), Ubicacion);
+        delete Factory;
+        Factory = nullptr;
+    }
+}

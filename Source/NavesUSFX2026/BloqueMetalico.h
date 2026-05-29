@@ -13,5 +13,12 @@ UCLASS()
 class NAVESUSFX2026_API ABloqueMetalico : public ABloque
 {
 	GENERATED_BODY()
+
+public:
+    ABloqueMetalico();
+    virtual FString ObtenerTipoBloque() const override
+    {
+        return TEXT("Bloque Metalico - Alta resistencia");
+    }
 	
 };

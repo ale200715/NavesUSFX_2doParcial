@@ -13,5 +13,12 @@ UCLASS()
 class NAVESUSFX2026_API ABloqueMadera : public ABloque
 {
 	GENERATED_BODY()
+
+public:
+    ABloqueMadera();
+    virtual FString ObtenerTipoBloque() const override
+    {
+        return TEXT("Bloque de Madera - Baja resistencia");
+    }
 	
 };

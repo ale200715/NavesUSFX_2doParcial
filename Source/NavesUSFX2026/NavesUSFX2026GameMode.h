@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/GameModeBase.h"
+#include "ObstaculoFactory.h" 
 #include "NavesUSFX2026GameMode.generated.h"
 
 class ABonus;
@@ -16,7 +17,6 @@ class ANavesUSFX2026GameMode : public AGameModeBase
 
 public:
 	ANavesUSFX2026GameMode();
-
 
 
 protected:
@@ -32,7 +32,14 @@ protected:
 
 public:
 	virtual void Tick(float DeltaTime) override;
+private:
+	void EquiparArmaInicial();
 
+	float TiempoAcumuladoObstaculos = 0.f;
+	float IntervaloSpawnObstaculos = 4.f;
+	float RadioSpawn = 1500.f;
+
+	void SpawnObstaculoAleatorio();
 	
 };
 

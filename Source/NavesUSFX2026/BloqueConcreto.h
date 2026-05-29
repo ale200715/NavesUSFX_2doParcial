@@ -14,4 +14,10 @@ class NAVESUSFX2026_API ABloqueConcreto : public ABloque
 {
 	GENERATED_BODY()
 	
+public:
+    ABloqueConcreto();
+    virtual FString ObtenerTipoBloque() const override
+    {
+        return TEXT("Bloque de Concreto - Resistencia media");
+    }
 };

@@ -1,0 +1,1202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+	<RuntimeProperties>
+		<CrashVersion>3</CrashVersion>
+		<ExecutionGuid>998CA40B43C4E751B2E10782DB539E9B</ExecutionGuid>
+		<CrashGUID>UE4CC-Windows-31FEB2134C9804C3E6A060984AB10A9F_0000</CrashGUID>
+		<IsEnsure>false</IsEnsure>
+		<IsAssert>true</IsAssert>
+		<CrashType>Assert</CrashType>
+		<ErrorMessage>Fatal error: [File:D:/Build/++UE4/Sync/Engine/Source/Runtime/CoreUObject/Private/UObject/UObjectGlobals.cpp] [Line: 3251] NewObject with empty name can&apos;t be used to create default subobjects (inside of UObject derived class constructor) as it produces inconsistent object names. Use ObjectInitializer.CreateDefaultSubobject&lt;&gt; instead.</ErrorMessage>
+		<CrashReporterMessage />
+		<ProcessId>24572</ProcessId>
+		<SecondsSinceStart>0</SecondsSinceStart>
+		<IsInternalBuild>false</IsInternalBuild>
+		<IsPerforceBuild>false</IsPerforceBuild>
+		<IsSourceDistribution>false</IsSourceDistribution>
+		<GameName>UE4-NavesUSFX2026</GameName>
+		<ExecutableName>UE4Editor</ExecutableName>
+		<BuildConfiguration>Development</BuildConfiguration>
+		<GameSessionID />
+		<Symbols>**UE4*Release-4.27-CL-18319896-Win64-Development</Symbols>
+		<PlatformName>Windows</PlatformName>
+		<PlatformNameIni>Windows</PlatformNameIni>
+		<EngineMode>Game</EngineMode>
+		<EngineModeEx>Unset</EngineModeEx>
+		<DeploymentName />
+		<EngineVersion>4.27.2-18319896+++UE4+Release-4.27</EngineVersion>
+		<CommandLine>CommandLineRemoved</CommandLine>
+		<LanguageLCID>0</LanguageLCID>
+		<AppDefaultLocale>es-BO</AppDefaultLocale>
+		<BuildVersion>++UE4+Release-4.27-CL-18319896</BuildVersion>
+		<IsUE4Release>true</IsUE4Release>
+		<IsRequestingExit>false</IsRequestingExit>
+		<UserName />
+		<BaseDir>D:/UnrealEngine/UE_4.27/UE_4.27/Engine/Binaries/Win64/</BaseDir>
+		<RootDir>D:/UnrealEngine/UE_4.27/UE_4.27/</RootDir>
+		<MachineId>0D6097F5424AD15D54536E85517B7FE1</MachineId>
+		<LoginId>0d6097f5424ad15d54536e85517b7fe1</LoginId>
+		<EpicAccountId>a89b83a55f39476a85e1c12bdc6cbacc</EpicAccountId>
+		<SourceContext />
+		<UserDescription />
+		<UserActivityHint />
+		<CrashDumpMode>0</CrashDumpMode>
+		<GameStateName />
+		<Misc.NumberOfCores>8</Misc.NumberOfCores>
+		<Misc.NumberOfCoresIncludingHyperthreads>12</Misc.NumberOfCoresIncludingHyperthreads>
+		<Misc.Is64bitOperatingSystem>1</Misc.Is64bitOperatingSystem>
+		<Misc.CPUVendor>GenuineIntel</Misc.CPUVendor>
+		<Misc.CPUBrand>12th Gen Intel(R) Core(TM) i5-12450H</Misc.CPUBrand>
+		<Misc.PrimaryGPUBrand>Intel(R) UHD Graphics</Misc.PrimaryGPUBrand>
+		<Misc.OSVersionMajor>Windows 10 (Release 2009)</Misc.OSVersionMajor>
+		<Misc.OSVersionMinor />
+		<MemoryStats.TotalPhysical>16831873024</MemoryStats.TotalPhysical>
+		<MemoryStats.TotalVirtual>140737488224256</MemoryStats.TotalVirtual>
+		<MemoryStats.PageSize>4096</MemoryStats.PageSize>
+		<MemoryStats.TotalPhysicalGB>16</MemoryStats.TotalPhysicalGB>
+		<MemoryStats.AvailablePhysical>4328439808</MemoryStats.AvailablePhysical>
+		<MemoryStats.AvailableVirtual>13001641984</MemoryStats.AvailableVirtual>
+		<MemoryStats.UsedPhysical>844050432</MemoryStats.UsedPhysical>
+		<MemoryStats.PeakUsedPhysical>844050432</MemoryStats.PeakUsedPhysical>
+		<MemoryStats.UsedVirtual>852590592</MemoryStats.UsedVirtual>
+		<MemoryStats.PeakUsedVirtual>852590592</MemoryStats.PeakUsedVirtual>
+		<MemoryStats.bIsOOM>0</MemoryStats.bIsOOM>
+		<MemoryStats.OOMAllocationSize>0</MemoryStats.OOMAllocationSize>
+		<MemoryStats.OOMAllocationAlignment>0</MemoryStats.OOMAllocationAlignment>
+		<NumMinidumpFramesToIgnore>4</NumMinidumpFramesToIgnore>
+		<CallStack>UE4Editor_CoreUObject
+UE4Editor_Engine
+UE4Editor_NavesUSFX2026!ABloqueConcreto::ABloqueConcreto() [D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\BloqueConcreto.cpp:10]
+UE4Editor_CoreUObject
+UE4Editor_CoreUObject
+UE4Editor_CoreUObject
+UE4Editor_CoreUObject
+UE4Editor_Core
+UE4Editor_Core
+UE4Editor_Projects
+UE4Editor_Projects
+UE4Editor
+UE4Editor
+UE4Editor
+UE4Editor
+UE4Editor
+UE4Editor
+UE4Editor
+kernel32
+ntdll</CallStack>
+		<PCallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 6302cd UE4Editor 0x00007ff7fe350000 + 3b7ff VCRUNTIME140 0x00007ffaba940000 + 1a9c0 ntdll 0x00007ffb14820000 + 1663df ntdll 0x00007ffb14820000 + 19497 ntdll 0x00007ffb14820000 + 70731 KERNELBASE 0x00007ffb11730000 + bfe0a UE4Editor-Core 0x00007ff9dd950000 + 630216 UE4Editor-Core 0x00007ff9dd950000 + 634218 UE4Editor-Core 0x00007ff9dd950000 + 35242d UE4Editor-CoreUObject 0x00007ffa62490000 + 41dae8 UE4Editor-Engine 0x00007ff9da5e0000 + ec06fa UE4Editor-NavesUSFX2026 0x00007ff9bee90000 + 47b0 UE4Editor-CoreUObject 0x00007ffa62490000 + 1461d3 UE4Editor-CoreUObject 0x00007ffa62490000 + 468faf UE4Editor-CoreUObject 0x00007ffa62490000 + 445411 UE4Editor-CoreUObject 0x00007ffa62490000 + 30ddc5 UE4Editor-Core 0x00007ff9dd950000 + 391bea UE4Editor-Core 0x00007ff9dd950000 + 3b15a3 UE4Editor-Projects 0x00007ffa99ad0000 + 26433 UE4Editor-Projects 0x00007ffa99ad0000 + 2674f UE4Editor 0x00007ff7fe350000 + 25642 UE4Editor 0x00007ff7fe350000 + 29000 UE4Editor 0x00007ff7fe350000 + 20d2c UE4Editor 0x00007ff7fe350000 + 210ba UE4Editor 0x00007ff7fe350000 + 240dd</PCallStack>
+		<PCallStackHash>52FC4CCD6469107E0B15B8483C4988A04D8AFD4D</PCallStackHash>
+		<Threads>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 6302cd UE4Editor 0x00007ff7fe350000 + 3b7ff VCRUNTIME140 0x00007ffaba940000 + 1a9c0 ntdll 0x00007ffb14820000 + 1663df ntdll 0x00007ffb14820000 + 19497 ntdll 0x00007ffb14820000 + 70731 KERNELBASE 0x00007ffb11730000 + bfe0a UE4Editor-Core 0x00007ff9dd950000 + 630216 UE4Editor-Core 0x00007ff9dd950000 + 634218 UE4Editor-Core 0x00007ff9dd950000 + 35242d UE4Editor-CoreUObject 0x00007ffa62490000 + 41dae8 UE4Editor-Engine 0x00007ff9da5e0000 + ec06fa UE4Editor-NavesUSFX2026 0x00007ff9bee90000 + 47b0 UE4Editor-CoreUObject 0x00007ffa62490000 + 1461d3 UE4Editor-CoreUObject 0x00007ffa62490000 + 468faf UE4Editor-CoreUObject 0x00007ffa62490000 + 445411 UE4Editor-CoreUObject 0x00007ffa62490000 + 30ddc5 UE4Editor-Core 0x00007ff9dd950000 + 391bea UE4Editor-Core 0x00007ff9dd950000 + 3b15a3 UE4Editor-Projects 0x00007ffa99ad0000 + 26433 UE4Editor-Projects 0x00007ffa99ad0000 + 2674f UE4Editor 0x00007ff7fe350000 + 25642 UE4Editor 0x00007ff7fe350000 + 29000 UE4Editor 0x00007ff7fe350000 + 20d2c UE4Editor 0x00007ff7fe350000 + 210ba UE4Editor 0x00007ff7fe350000 + 240dd UE4Editor 0x00007ff7fe350000 + 35984 UE4Editor 0x00007ff7fe350000 + 3853a KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>true</IsCrashed>
+				<Registers />
+				<ThreadID>11248</ThreadID>
+				<ThreadName>GameThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 1623c4 KERNELBASE 0x00007ffb11730000 + ba7c4 UE4Editor-Core 0x00007ff9dd950000 + 64f348 UE4Editor-Core 0x00007ff9dd950000 + 630718 UE4Editor-Core 0x00007ff9dd950000 + 629251 UE4Editor-Core 0x00007ff9dd950000 + 633582 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14372</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-TraceLog 0x00007ffb07a90000 + 10b36 UE4Editor-TraceLog 0x00007ffb07a90000 + 1076 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19680</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5868</ThreadID>
+				<ThreadName>TaskGraphThreadNP 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12920</ThreadID>
+				<ThreadName>TaskGraphThreadNP 1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19288</ThreadID>
+				<ThreadName>TaskGraphThreadNP 2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2484</ThreadID>
+				<ThreadName>TaskGraphThreadNP 3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14896</ThreadID>
+				<ThreadName>TaskGraphThreadNP 4</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19220</ThreadID>
+				<ThreadName>TaskGraphThreadNP 5</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4744</ThreadID>
+				<ThreadName>TaskGraphThreadNP 6</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17488</ThreadID>
+				<ThreadName>TaskGraphThreadNP 7</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18976</ThreadID>
+				<ThreadName>TaskGraphThreadNP 8</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18804</ThreadID>
+				<ThreadName>TaskGraphThreadNP 9</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25456</ThreadID>
+				<ThreadName>TaskGraphThreadHP 10</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11184</ThreadID>
+				<ThreadName>TaskGraphThreadHP 11</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26496</ThreadID>
+				<ThreadName>TaskGraphThreadHP 12</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10320</ThreadID>
+				<ThreadName>TaskGraphThreadHP 13</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25636</ThreadID>
+				<ThreadName>TaskGraphThreadHP 14</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12008</ThreadID>
+				<ThreadName>TaskGraphThreadHP 15</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28080</ThreadID>
+				<ThreadName>TaskGraphThreadHP 16</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26888</ThreadID>
+				<ThreadName>TaskGraphThreadHP 17</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4740</ThreadID>
+				<ThreadName>TaskGraphThreadHP 18</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b1008 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22192</ThreadID>
+				<ThreadName>TaskGraphThreadHP 19</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20888</ThreadID>
+				<ThreadName>TaskGraphThreadBP 20</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24324</ThreadID>
+				<ThreadName>TaskGraphThreadBP 21</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13600</ThreadID>
+				<ThreadName>TaskGraphThreadBP 22</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17560</ThreadID>
+				<ThreadName>TaskGraphThreadBP 23</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9236</ThreadID>
+				<ThreadName>TaskGraphThreadBP 24</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14860</ThreadID>
+				<ThreadName>TaskGraphThreadBP 25</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25500</ThreadID>
+				<ThreadName>TaskGraphThreadBP 26</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11804</ThreadID>
+				<ThreadName>TaskGraphThreadBP 27</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24524</ThreadID>
+				<ThreadName>TaskGraphThreadBP 28</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6b6cd UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 52a6e UE4Editor-Core 0x00007ff9dd950000 + b1507 UE4Editor-Core 0x00007ff9dd950000 + b2860 UE4Editor-Core 0x00007ff9dd950000 + b9aa5 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9640</ThreadID>
+				<ThreadName>TaskGraphThreadBP 29</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b204b UE4Editor-Core 0x00007ff9dd950000 + b27ce UE4Editor-Core 0x00007ff9dd950000 + 435e3d UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10968</ThreadID>
+				<ThreadName>StatsThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11316</ThreadID>
+				<ThreadName>PoolThread 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15192</ThreadID>
+				<ThreadName>PoolThread 1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4788</ThreadID>
+				<ThreadName>PoolThread 2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21400</ThreadID>
+				<ThreadName>PoolThread 3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22712</ThreadID>
+				<ThreadName>PoolThread 4</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11384</ThreadID>
+				<ThreadName>PoolThread 5</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22488</ThreadID>
+				<ThreadName>PoolThread 6</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26092</ThreadID>
+				<ThreadName>PoolThread 7</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6860</ThreadID>
+				<ThreadName>PoolThread 8</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21348</ThreadID>
+				<ThreadName>PoolThread 9</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28552</ThreadID>
+				<ThreadName>PoolThread 10</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25364</ThreadID>
+				<ThreadName>PoolThread 11</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27756</ThreadID>
+				<ThreadName>PoolThread 12</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2932</ThreadID>
+				<ThreadName>PoolThread 13</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18644</ThreadID>
+				<ThreadName>PoolThread 14</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11144</ThreadID>
+				<ThreadName>PoolThread 15</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2944</ThreadID>
+				<ThreadName>PoolThread 16</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17500</ThreadID>
+				<ThreadName>PoolThread 17</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8868</ThreadID>
+				<ThreadName>PoolThread 18</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4016</ThreadID>
+				<ThreadName>PoolThread 19</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26932</ThreadID>
+				<ThreadName>PoolThread 20</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20216</ThreadID>
+				<ThreadName>PoolThread 21</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-Core 0x00007ff9dd950000 + 362e25 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24436</ThreadID>
+				<ThreadName>FAsyncWriter_NavesUSFX2026</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 165954 ntdll 0x00007ffb14820000 + 23c4e KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4576</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 165954 ntdll 0x00007ffb14820000 + 23c4e KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20416</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 165954 ntdll 0x00007ffb14820000 + 23c4e KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22400</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 165954 ntdll 0x00007ffb14820000 + 23c4e KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28212</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Media 0x00007ffa7f640000 + 4844 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24140</ThreadID>
+				<ThreadName>FMediaTicker</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 165954 ntdll 0x00007ffb14820000 + 23c4e KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7384</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-HTTP 0x00007ff9d1e20000 + acec9 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11008</ThreadID>
+				<ThreadName>HttpManagerThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-WebSockets 0x00007ff9cbe90000 + 7f34e UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24892</ThreadID>
+				<ThreadName>LibwebsocketsThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 165954 ntdll 0x00007ffb14820000 + 23c4e KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25616</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-OnlineSubsystem 0x00007ff9cc190000 + 12f5c6 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>23860</ThreadID>
+				<ThreadName>OnlineAsyncTaskThreadNull DefaultInstance(1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6888</ThreadID>
+				<ThreadName>PoolThread 22</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29328</ThreadID>
+				<ThreadName>PoolThread 23</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7036</ThreadID>
+				<ThreadName>PoolThread 24</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + 1c525f UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18028</ThreadID>
+				<ThreadName>PoolThread 25</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-Core 0x00007ff9dd950000 + 65111b UE4Editor-ApplicationCore 0x00007ffa99a40000 + 3b8b7 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12420</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 1627f4 KERNELBASE 0x00007ffb11730000 + 34ce3 CRYPT32 0x00007ffb11500000 + 9e6d7 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4708</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161dc4 KERNELBASE 0x00007ffb11730000 + 352cc NvMessageBus 0x00007ffaf0c80000 + 65eca NvMessageBus 0x00007ffaf0c80000 + 62cc6 NvMessageBus 0x00007ffaf0c80000 + 2501ca KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26272</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 1658f4 ntdll 0x00007ffb14820000 + 4a08e KERNELBASE 0x00007ffb11730000 + 34fc8 NvMessageBus 0x00007ffaf0c80000 + 1eab39 NvMessageBus 0x00007ffaf0c80000 + 205c2 NvMessageBus 0x00007ffaf0c80000 + 17fda NvMessageBus 0x00007ffaf0c80000 + 2501ca KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8540</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 1658f4 ntdll 0x00007ffb14820000 + 4a08e KERNELBASE 0x00007ffb11730000 + 34fc8 nvwgf2umx 0x00007ffa8e6f0000 + e8a5e9 nvwgf2umx 0x00007ffa8e6f0000 + e8a7e2 nvwgf2umx 0x00007ffa8e6f0000 + 425713 nvwgf2umx 0x00007ffa8e6f0000 + 42ab4f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11920</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 96a17b nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13372</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 1627f4 KERNELBASE 0x00007ffb11730000 + 34ce3 KERNELBASE 0x00007ffb11730000 + 34bb1 nvwgf2umx 0x00007ffa8e6f0000 + 129166 nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28924</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7936</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>23880</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>23900</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7536</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>3236</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4236</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 59e6be nvwgf2umx 0x00007ffa8e6f0000 + 59e035 nvwgf2umx 0x00007ffa8e6f0000 + 592dcd nvwgf2umx 0x00007ffa8e6f0000 + aa5a7a nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20160</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26832</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 1658f4 ntdll 0x00007ffb14820000 + 4a08e KERNELBASE 0x00007ffb11730000 + 34fc8 GfnRuntimeSdk 0x00007ff9c9090000 + fd148 GfnRuntimeSdk 0x00007ff9c9090000 + fb198 GfnRuntimeSdk 0x00007ff9c9090000 + fb010 GfnRuntimeSdk 0x00007ff9c9090000 + dd16c GfnRuntimeSdk 0x00007ff9c9090000 + dd771 GfnRuntimeSdk 0x00007ff9c9090000 + cb0b8 GfnRuntimeSdk 0x00007ff9c9090000 + 1ab46c KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29192</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Messaging 0x00007ff9c8f80000 + 206a7 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25876</ThreadID>
+				<ThreadName>FMessageBus.DefaultBus.Router</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-Core 0x00007ff9dd950000 + 65111b UE4Editor-Engine 0x00007ff9da5e0000 + 13bb0b0 UE4Editor-Engine 0x00007ff9da5e0000 + 13f2ab7 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4792</ThreadID>
+				<ThreadName>ShaderCompilingThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-DerivedDataCache 0x00007ff9d23e0000 + c52da UE4Editor-DerivedDataCache 0x00007ff9d23e0000 + bca34 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>23504</ThreadID>
+				<ThreadName>FDDCCleanup</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-Core 0x00007ff9dd950000 + 65111b UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 7f604 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18132</ThreadID>
+				<ThreadName>FAssetDataDiscovery</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162744 KERNELBASE 0x00007ffb11730000 + 38787 KERNELBASE 0x00007ffb11730000 + 39df7 UE4Editor-Core 0x00007ff9dd950000 + 64caf8 UE4Editor-Core 0x00007ff9dd950000 + ed785 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 6d9f5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 38eb5 UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 1c6ca UE4Editor-AssetRegistry 0x00007ff9d93b0000 + 805f7 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11172</ThreadID>
+				<ThreadName>FAssetDataGatherer</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-Core 0x00007ff9dd950000 + 65111b UE4Editor-Engine 0x00007ff9da5e0000 + 18305bc UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14000</ThreadID>
+				<ThreadName>FVirtualTextureDCCCacheCleanup</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f nvwgf2umx 0x00007ffa8e6f0000 + 946168 nvwgf2umx 0x00007ffa8e6f0000 + 94608f nvwgf2umx 0x00007ffa8e6f0000 + e5caba KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10188</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-Core 0x00007ff9dd950000 + b204b UE4Editor-Core 0x00007ff9dd950000 + b27ce UE4Editor-RenderCore 0x00007ffa88740000 + a9c67 UE4Editor-RenderCore 0x00007ffa88740000 + b2f34 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18464</ThreadID>
+				<ThreadName>RenderThread 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-Core 0x00007ff9dd950000 + 65111b UE4Editor-RenderCore 0x00007ffa88740000 + b3078 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22128</ThreadID>
+				<ThreadName>RTHeartBeat 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 162324 ntdll 0x00007ffb14820000 + d46d4 KERNELBASE 0x00007ffb11730000 + 6f341 UE4Editor-Core 0x00007ff9dd950000 + 65111b UE4Editor-TcpMessaging 0x00007ff9bf1c0000 + df99 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12292</ThreadID>
+				<ThreadName>FTcpMessageTransport</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-UdpMessaging 0x00007ff9bf150000 + 29781 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21020</ThreadID>
+				<ThreadName>FUdpMessageProcessor</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-UdpMessaging 0x00007ff9bf150000 + 296f0 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>23160</ThreadID>
+				<ThreadName>FUdpMessageBeacon</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 KERNELBASE 0x00007ffb11730000 + 2e40f UE4Editor-Core 0x00007ff9dd950000 + 653f43 UE4Editor-UdpMessaging 0x00007ff9bf150000 + 29c46 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18340</ThreadID>
+				<ThreadName>FUdpMessageProcessor.Sender</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 mswsock 0x00007ffb10670000 + 951a mswsock 0x00007ffb10670000 + 91f2 WS2_32 0x00007ffb14140000 + 119d1 UE4Editor-Sockets 0x00007ffa7f520000 + 12559 UE4Editor-Sockets 0x00007ffa7f520000 + 1c3da UE4Editor-UdpMessaging 0x00007ff9bf150000 + 319ba UE4Editor-UdpMessaging 0x00007ff9bf150000 + 299a0 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28480</ThreadID>
+				<ThreadName>UdpMessageMulticastReceiver</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffb14820000 + 161d24 mswsock 0x00007ffb10670000 + 951a mswsock 0x00007ffb10670000 + 91f2 WS2_32 0x00007ffb14140000 + 119d1 UE4Editor-Sockets 0x00007ffa7f520000 + 12559 UE4Editor-Sockets 0x00007ffa7f520000 + 1c3da UE4Editor-UdpMessaging 0x00007ff9bf150000 + 319ba UE4Editor-UdpMessaging 0x00007ff9bf150000 + 299a0 UE4Editor-Core 0x00007ff9dd950000 + 64ff0b UE4Editor-Core 0x00007ff9dd950000 + 647050 KERNEL32 0x00007ffb13440000 + 2e957 ntdll 0x00007ffb14820000 + 427c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16416</ThreadID>
+				<ThreadName>UdpMessageUnicastReceiver</ThreadName>
+			</Thread>
+		</Threads>
+		<TimeOfCrash>639156333920170000</TimeOfCrash>
+		<bAllowToBeContacted>1</bAllowToBeContacted>
+		<PlatformFullName>Win64 [Windows 10 (Release 2009)  64b]</PlatformFullName>
+		<CrashReportClientVersion>1.0</CrashReportClientVersion>
+		<Modules>D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\tbb.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\tbbmalloc.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor.exe
+D:\ProyectosUE\NavesUSFX2026\Binaries\Win64\UE4Editor-NavesUSFX2026.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\SoundFields\Binaries\Win64\UE4Editor-SoundFields.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\PropertyAccess\Binaries\Win64\UE4Editor-PropertyAccessEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\PhysXVehicles\Binaries\Win64\UE4Editor-PhysXVehiclesEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\PhysXVehicles\Binaries\Win64\UE4Editor-PhysXVehicles.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\LocationServicesBPLibrary\Binaries\Win64\UE4Editor-LocationServicesBPLibrary.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\AudioSynesthesia\Binaries\Win64\UE4Editor-AudioSynesthesia.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioAnalyzer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\AudioSynesthesia\Binaries\Win64\UE4Editor-AudioSynesthesiaCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Messaging\UdpMessaging\Binaries\Win64\UE4Editor-UdpMessaging.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Messaging\TcpMessaging\Binaries\Win64\UE4Editor-TcpMessaging.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Serialization.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Cbor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UE4Editor-ImgMediaEngine.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\MovieScene\ActorSequence\Binaries\Win64\UE4Editor-ActorSequence.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapHandMeshing.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapSecureStorage.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapIdentity.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapHandTracking.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapEyeTracker.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapController.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapARPinImpl.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapAR.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapImageTracker.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeapPassableWorld\Binaries\Win64\UE4Editor-MagicLeapARPin.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeapLightEstimation\Binaries\Win64\UE4Editor-MagicLeapLightEstimation.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapPlanes.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\PythonScriptPlugin\Binaries\Win64\UE4Editor-PythonScriptPlugin.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Editor\ContentBrowser\ContentBrowserFileDataSource\Binaries\Win64\UE4Editor-ContentBrowserFileDataSource.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\FX\Niagara\Binaries\Win64\UE4Editor-NiagaraAnimNotifies.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\FX\Niagara\Binaries\Win64\UE4Editor-NiagaraEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SessionFrontend.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\FX\Niagara\Binaries\Win64\UE4Editor-Niagara.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Editor\GameplayTagsEditor\Binaries\Win64\UE4Editor-GameplayTagsEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Editor\FacialAnimation\Binaries\Win64\UE4Editor-FacialAnimationEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Editor\FacialAnimation\Binaries\Win64\UE4Editor-FacialAnimation.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Editor\DataValidation\Binaries\Win64\UE4Editor-DataValidation.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Blutility.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PixelInspectorModule.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-HotReload.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MainFrame.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LauncherServices.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TranslationEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LocalizationCommandletExecution.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Editor\AssetManagerEditor\Binaries\Win64\UE4Editor-AssetManagerEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TreeMap.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Developer\PropertyAccessNode\Binaries\Win64\UE4Editor-PropertyAccessNode.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Developer\AnimationSharing\Binaries\Win64\UE4Editor-AnimationSharing.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\SignificanceManager\Binaries\Win64\UE4Editor-SignificanceManager.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Cameras\GameplayCameras\Binaries\Win64\UE4Editor-GameplayCameras.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\MovieScene\TemplateSequence\Binaries\Win64\UE4Editor-TemplateSequence.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Blendables\LightPropagationVolume\Binaries\Win64\UE4Editor-LightPropagationVolumeRuntime.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\AI\EnvironmentQueryEditor\Binaries\Win64\UE4Editor-EnvironmentQueryEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\2D\Paper2D\Binaries\Win64\UE4Editor-Paper2D.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\WebMMoviePlayer\Binaries\Win64\UE4Editor-WebMMoviePlayer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Media\WebMMedia\Binaries\Win64\UE4Editor-WebMMedia.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\WindowsMoviePlayer\Binaries\Win64\UE4Editor-WindowsMoviePlayer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-NetworkReplayStreaming.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\NvClothPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-OverlayEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Overlay.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-StringTableEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GameplayTasksEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-BehaviorTreeEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AIGraph.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-FunctionalTesting.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AutomationController.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AutomationMessages.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WorkspaceMenuStructure.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-CollisionAnalyzer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MessageLog.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-UMGEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-DetailCustomizations.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioSettingsEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ComponentVisualizers.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ConfigEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-InternationalizationSettings.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SlateReflector.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LandscapeEditorUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SourceCodeAccess.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-XAudio2.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshBuilder.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshBoneReduction.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\SkeletalReduction\Binaries\Win64\UE4Editor-SkeletalMeshReduction.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\ProxyLODPlugin\Binaries\Win64\UE4Editor-ProxyLODMeshReduction.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-QuadricMeshReduction.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshReductionInterface.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshMergeUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshBuilderCommon.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\embree.2.14.0.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-NullInstallBundleManager.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\ShaderConductor\Win64\ShaderConductor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-VulkanShaderFormat.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ShaderFormatVectorVM.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-VectorVM.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ShaderFormatOpenGL.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\dxil.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\ShaderConductor\Win64\dxcompiler.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ShaderFormatD3D.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MetalShaderFormat.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-FileUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ShaderPreprocessor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ShaderCompilerCommon.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Developer\TextureFormatOodle\Binaries\Win64\UE4Editor-TextureFormatOodle.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TextureFormatUncompressed.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TextureFormatPVR.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Qualcomm\Win64\TextureConverter.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TextureFormatETC2.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TextureFormatDXT.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Intel\ISPCTexComp\Win64-Release\ispc_texcomp.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TextureFormatIntelISPCTexComp.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ImageWrapper.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TextureFormatASTC.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioFormatOpus.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015\libvorbis_64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Ogg\Win64\VS2015\libogg_64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioFormatOgg.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioFormatADPCM.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WindowsServerTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WindowsClientTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WindowsTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WindowsNoEditorTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\IOS\UE4Editor-TVOSTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MacServerTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MacClientTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MacTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MacNoEditorTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Lumin\UE4Editor-LuminTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Linux\UE4Editor-LinuxAArch64ServerTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Linux\UE4Editor-LinuxAArch64ClientTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Linux\UE4Editor-LinuxAArch64NoEditorTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Linux\UE4Editor-LinuxServerTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Linux\UE4Editor-LinuxClientTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Linux\UE4Editor-LinuxNoEditorTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Linux\UE4Editor-LinuxTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Messaging.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\IOS\UE4Editor-IOSTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LaunchDaemonMessages.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\Android\UE4Editor-AndroidTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AllDesktopTargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW\Win64\GfnRuntimeSdk.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath\Win64\GFSDK_Aftermath_Lib.x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Settings.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PhysX3CookingPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PhysXCooking.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\APEX_ClothingPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\APEX_LegacyPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\APEXFrameworkPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PhysX3PROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PxPvdSDKPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PhysX3CommonPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\PhysX3\Win64\VS2015\PxFoundationPROFILE_x64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WindowsPlatformFeatures.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GameplayMediaEncoder.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AVEncoder.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Oculus\OVRPlugin\OVRPlugin\Win64\OVRPlugin.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\Steam\SteamVR\Binaries\Win64\UE4Editor-SteamVRInputDevice.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\OpenVR\OpenVRv1_5_17\Win64\openvr_api.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\Steam\SteamVR\Binaries\Win64\UE4Editor-SteamVR.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\ProceduralMeshComponent\Binaries\Win64\UE4Editor-ProceduralMeshComponent.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\Oculus\OculusVR\Binaries\Win64\UE4Editor-OculusHMD.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\OpenXREyeTracker\Binaries\Win64\UE4Editor-OpenXREyeTracker.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EyeTracker.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\OpenXRHandTracking\Binaries\Win64\UE4Editor-OpenXRHandTracking.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Animation\LiveLink\Binaries\Win64\UE4Editor-LiveLink.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LiveLinkMessageBusFramework.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\OpenXR\Binaries\Win64\UE4Editor-OpenXRAR.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\OpenXR\Binaries\Win64\UE4Editor-OpenXRHMD.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-D3D12RHI.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-D3D11RHI.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\ChunkDownloader\Binaries\Win64\UE4Editor-ChunkDownloader.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Online\OnlineSubsystemUtils\Binaries\Win64\UE4Editor-OnlineBlueprintSupport.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Online\OnlineSubsystemNull\Binaries\Win64\UE4Editor-OnlineSubsystemNull.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Online\OnlineSubsystemUtils\Binaries\Win64\UE4Editor-OnlineSubsystemUtils.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-XMPP.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\ExampleDeviceProfileSelector\Binaries\Win64\UE4Editor-ExampleDeviceProfileSelector.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Portal\LauncherChunkInstaller\Binaries\Win64\UE4Editor-LauncherChunkInstaller.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Voice.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WebSockets.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Online\OnlineSubsystem\Binaries\Win64\UE4Editor-OnlineSubsystem.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Media\WmfMedia\Binaries\Win64\UE4Editor-WmfMedia.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Media\WmfMedia\Binaries\Win64\UE4Editor-WmfMediaFactory.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Media\ImgMedia\Binaries\Win64\UE4Editor-ExrReaderGpu.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MLSDK\Binaries\Win64\UE4Editor-MLSDK.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeap.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapPrivileges.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-OpenGLDrv.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Lumin\MagicLeap\Binaries\Win64\UE4Editor-MagicLeapHelperVulkan.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-VulkanRHI.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\ChaosCloth\Binaries\Win64\UE4Editor-ChaosCloth.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\FX\Niagara\Binaries\Win64\UE4Editor-NiagaraVertexFactories.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\FX\Niagara\Binaries\Win64\UE4Editor-NiagaraShader.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\FX\Niagara\Binaries\Win64\UE4Editor-NiagaraCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Enterprise\DatasmithContent\Binaries\Win64\UE4Editor-DatasmithContent.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Enterprise\VariantManagerContent\Binaries\Win64\UE4Editor-VariantManagerContent.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Developer\PixWinPlugin\Binaries\Win64\UE4Editor-PixWinPlugin.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AIModule.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GameplayTasks.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GameplayDebugger.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Python3\Win64\python37.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\PythonScriptPlugin\Binaries\Win64\UE4Editor-PythonScriptPluginPreload.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\PlatformCrypto\Binaries\Win64\UE4Editor-PlatformCryptoOpenSSL.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Compression\OodleData\Binaries\Win64\UE4Editor-OodleDataCompressionFormat.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\XGEController\Binaries\Win64\UE4Editor-XGEController.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\DbgHelp\dbghelp.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AnimationModifiers.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\libsndfile\Win64\libsndfile-1.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SlateRHIRenderer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MRMesh.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AVIWriter.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-XmlParser.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SequenceRecorder.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LiveLinkInterface.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AssetTools.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AugmentedReality.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SerializedRecorderInterface.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MovieSceneCapture.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MovieSceneTools.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ContentBrowser.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-CommonMenuExtensions.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SourceControlWindows.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ContentBrowserData.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-DesktopWidgets.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-BlueprintCompilerCppBackend.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Navmesh.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SceneDepthPickerMode.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ActorPickerMode.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SSL.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PIEPreviewDeviceSpecification.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ClothingSystemRuntimeNv.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Sequencer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-HeadMountedDisplay.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LevelEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AnimationCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-HardwareTargeting.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ClassViewer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MaterialBaking.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AdvancedPreviewScene.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AnimGraphRuntime.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MediaAssets.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-BlueprintNativeCodeGen.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SharedSettingsWidgets.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-KismetCompiler.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-KismetWidgets.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Voronoi.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-UELibSampleRate.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Renderer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-InteractiveToolsFramework.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-NavigationSystem.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-UnrealAudio.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-HTTP.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SourceControl.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-DirectoryWatcher.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-IoStoreUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ToolMenus.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-DerivedDataCache.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TimeManagement.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PIEPreviewDeviceProfileSelector.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ClothingSystemRuntimeCommon.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-VREditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ViewportInteraction.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MovieSceneTracks.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MovieScene.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GameProjectGeneration.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AddContentDialog.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Localization.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MaterialUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Foliage.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GraphEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EditorWidgets.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PropertyEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MaterialEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-CurveEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-BlueprintGraph.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AnimGraph.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\libfbxsdk.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Chaos.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Kismet.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-UnrealEd.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-WidgetCarousel.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-StatsViewer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-LevelSequence.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-BuildPatchServices.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PhysicsCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AssetRegistry.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EditorStyle.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-UMG.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SlateCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Slate.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Engine.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Core.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshUtilitiesCommon.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-HTTPServer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EditorInteractiveToolsFramework.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-CrunchCompression.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ClothingSystemEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ReliabilityHandlerComponent.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PakFile.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-HierarchicalLODUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-JsonUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SoundFieldRendering.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-StaticMeshDescription.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioMixerCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TargetPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PropertyPath.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SwarmInterface.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SignalProcessing.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Landscape.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-RSA.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SkeletalMeshUtilitiesCommon.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EditorSubsystem.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-CinematicCamera.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MeshDescription.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AppFramework.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-CoreUObject.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-UnrealEdMessages.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AssetTagsEditor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ClothingSystemRuntimeInterface.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GameplayTags.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-SandboxFile.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\PlatformCrypto\Binaries\Win64\UE4Editor-PlatformCrypto.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\nvTextureTools\Win64\nvtt_64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TextureCompressor.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-CookedIterativeFile.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-StreamingFile.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-NetworkFile.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Networking.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PropertyAccess.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ScriptDisassembler.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-IESFile.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ImageWriteQueue.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioExtensions.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PacketHandler.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Sockets.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AnalyticsET.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Media.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EngineSettings.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-NetCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioMixer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PakFileUtilities.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MaterialShaderQualitySettings.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Json.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-DesktopPlatform.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-RenderCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-DeveloperSettings.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-AudioPlatformConfiguration.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-InstallBundleManager.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EngineMessages.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MediaUtils.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-RHI.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ClothingSystemEditorInterface.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PreLoadScreen.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ApplicationCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Projects.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-InputCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-PerfCounters.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MoviePlayer.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-ImageCore.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-RawMesh.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\RuntimePhysXCooking\Binaries\Win64\UE4Editor-RuntimePhysXCooking.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015\libvorbisfile_64.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Runtime\Steam\SteamVR\Binaries\Win64\UE4Editor-SteamVRInput.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-EditorAnalyticsSession.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-MediaInfo.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\AI\AISupport\Binaries\Win64\UE4Editor-AISupportModule.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-Analytics.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\ThirdParty\Python3\Win64\python3.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-GeForceNOWWrapper.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Plugins\Experimental\PlatformCrypto\Binaries\Win64\UE4Editor-PlatformCryptoTypes.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-TraceLog.dll
+D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Binaries\Win64\UE4Editor-BuildSettings.dll</Modules>
+	</RuntimeProperties>
+	<PlatformProperties>
+		<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
+		<IsRunningOnBattery>true</IsRunningOnBattery>
+		<PlatformCallbackResult>0</PlatformCallbackResult>
+	</PlatformProperties>
+	<EngineData>
+		<RHI.IsGPUOverclocked>false</RHI.IsGPUOverclocked>
+		<RHI.RHIName>D3D11</RHI.RHIName>
+		<RHI.AdapterName>NVIDIA GeForce GTX 1650</RHI.AdapterName>
+		<RHI.UserDriverVersion>592.27</RHI.UserDriverVersion>
+		<RHI.InternalDriverVersion>32.0.15.9227</RHI.InternalDriverVersion>
+		<RHI.DriverDate>4-1-2026</RHI.DriverDate>
+		<RHI.FeatureLevel>SM5</RHI.FeatureLevel>
+		<DeviceProfile.Name>Windows</DeviceProfile.Name>
+	</EngineData>
+	<GameData />
+</FGenericCrashContext>
