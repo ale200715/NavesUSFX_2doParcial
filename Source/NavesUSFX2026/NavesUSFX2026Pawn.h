@@ -79,16 +79,9 @@ public:
 	FORCEINLINE class USpringArmComponent* GetCameraBoom() const { return CameraBoom; }
 
 private:
-	// Puntero al arma actual de la nave (Usa el patrón)
 	class CArma* MyArma;
 public:
-	/*/
-	void SetArma(CArma* NuevaArma) {
-		if (MyArma) delete MyArma;
-		MyArma = NuevaArma;
-	}
-	/*/
-	// Destructor para liberar memoria
+
 	virtual ~ANavesUSFX2026Pawn();
 	void SetArma(CArma* NuevaArma);
 	void CambiarArmaNormal();

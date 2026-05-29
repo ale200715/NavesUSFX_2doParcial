@@ -6,8 +6,7 @@
 
 AProyectilMisil::AProyectilMisil()
 {
-    UProjectileMovementComponent* ProjMovement =
-        FindComponentByClass<UProjectileMovementComponent>();
+    UProjectileMovementComponent* ProjMovement = FindComponentByClass<UProjectileMovementComponent>();
 
     if (ProjMovement)
     {

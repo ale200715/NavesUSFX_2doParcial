@@ -29,10 +29,6 @@ D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX202
 D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\AProyectilMisil.h
 D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\AProyectilMisil.generated.h
 D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Pawn.generated.h
-D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
-D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\GeneradorLaberinto.generated.h
-D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
-D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bonus.generated.h
 D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/GameplayStatics.h
 D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/KismetSystemLibrary.h
 D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
@@ -42,5 +38,3 @@ D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\En
 D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet\GameplayStaticsTypes.h
 D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStaticsTypes.generated.h
 D:\UnrealEngine\UE_4.27\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStatics.generated.h
-D:\ProyectosUE\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
-D:\ProyectosUE\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAnimal.generated.h

@@ -6,9 +6,7 @@
 
 AProyectilNormal::AProyectilNormal()
 {
-    // Obtenemos el componente de movimiento de forma segura
-    UProjectileMovementComponent* ProjMovement =
-        FindComponentByClass<UProjectileMovementComponent>();
+    UProjectileMovementComponent* ProjMovement = FindComponentByClass<UProjectileMovementComponent>();
 
     if (ProjMovement)
     {

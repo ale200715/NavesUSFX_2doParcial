@@ -64,25 +64,20 @@ void ANavesUSFX2026Pawn::SetupPlayerInputComponent(class UInputComponent* Player
 	PlayerInputComponent->BindAxis(FireForwardBinding);
 	PlayerInputComponent->BindAxis(FireRightBinding);
 
-	PlayerInputComponent->BindAction("ArmaNormal", IE_Pressed, this,
-		&ANavesUSFX2026Pawn::CambiarArmaNormal);
-	PlayerInputComponent->BindAction("ArmaMisil", IE_Pressed, this,
-		&ANavesUSFX2026Pawn::CambiarArmaMisil);
+	PlayerInputComponent->BindAction("ArmaNormal", IE_Pressed, this,&ANavesUSFX2026Pawn::CambiarArmaNormal);
+	PlayerInputComponent->BindAction("ArmaMisil", IE_Pressed, this,&ANavesUSFX2026Pawn::CambiarArmaMisil);
 }
 
 void ANavesUSFX2026Pawn::Tick(float DeltaSeconds)
 {
-	// Find movement direction
+
 	const float ForwardValue = GetInputAxisValue(MoveForwardBinding);
 	const float RightValue = GetInputAxisValue(MoveRightBinding);
 
-	// Clamp max size so that (X=1, Y=1) doesn't cause faster movement in diagonal directions
 	const FVector MoveDirection = FVector(ForwardValue, RightValue, 0.f).GetClampedToMaxSize(1.0f);
 
-	// Calculate  movement
 	const FVector Movement = MoveDirection * MoveSpeed * DeltaSeconds;
-
-	// If non-zero size, move this actor
+	
 	if (Movement.SizeSquared() > 0.0f)
 	{
 		const FRotator NewRotation = Movement.Rotation();
@@ -97,18 +92,15 @@ void ANavesUSFX2026Pawn::Tick(float DeltaSeconds)
 		}
 	}
 	
-	// Create fire direction vector
 	const float FireForwardValue = GetInputAxisValue(FireForwardBinding);
 	const float FireRightValue = GetInputAxisValue(FireRightBinding);
 	const FVector FireDirection = FVector(FireForwardValue, FireRightValue, 0.f);
 
-	// Try and fire a shot
 	FireShot(FireDirection);
 }
 
 void ANavesUSFX2026Pawn::FireShot(FVector FireDirection)
 {
-	// If it's ok to fire again
 	if (bCanFire == true)
 	{
 		// If we are pressing fire stick in a direction
@@ -121,27 +113,20 @@ void ANavesUSFX2026Pawn::FireShot(FVector FireDirection)
 			UWorld* const World = GetWorld();
 			if (World != nullptr)
 			{
-				// =======================================================================
-				// MODIFICACIÓN CON EL PATRÓN DE DISEÑO (FACTORY METHOD)
-				// =======================================================================
 				if (MyArma != nullptr)
 				{
-					// La nave le delega a la fábrica la creación física del proyectil
 					MyArma->Disparar(World, SpawnLocation, FireRotation);
 				}
 				else
 				{
-					// COMPORTAMIENTO POR DEFECTO ORIGINAL (Sin asignar el puntero a MyArma)
 					World->SpawnActor<ANavesUSFX2026Projectile>(SpawnLocation, FireRotation);
 				}
-				// =======================================================================
 			}
 
 			bCanFire = false;
-			// Nota: Asegúrate de que use GetWorld()->GetTimerManager() si daba problemas compilando solo con World
+
 			GetWorld()->GetTimerManager().SetTimer(TimerHandle_ShotTimerExpired, this, &ANavesUSFX2026Pawn::ShotTimerExpired, FireRate);
 
-			// try and play the sound if specified
 			if (FireSound != nullptr)
 			{
 				UGameplayStatics::PlaySoundAtLocation(this, FireSound, GetActorLocation());
@@ -175,13 +160,11 @@ ANavesUSFX2026Pawn::~ANavesUSFX2026Pawn()
 void ANavesUSFX2026Pawn::CambiarArmaNormal()
 {
 	SetArma(new CArmaNormal());
-	GEngine->AddOnScreenDebugMessage(-1, 2.f, FColor::Cyan,
-		TEXT("Arma cambiada: Bala Normal (rapida)"));
+	GEngine->AddOnScreenDebugMessage(-1, 2.f, FColor::Cyan, TEXT("Cambio de arma a Bala Normal (rapida)"));
 }
 
 void ANavesUSFX2026Pawn::CambiarArmaMisil()
 {
 	SetArma(new CArmaMisil());
-	GEngine->AddOnScreenDebugMessage(-1, 2.f, FColor::Orange,
-		TEXT("Arma cambiada: Misil (lento, devastador)"));
+	GEngine->AddOnScreenDebugMessage(-1, 2.f, FColor::Orange, TEXT("Cambio de arma a Misil(lento)"));
 }

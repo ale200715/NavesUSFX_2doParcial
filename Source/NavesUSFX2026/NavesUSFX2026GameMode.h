@@ -22,13 +22,9 @@ public:
 protected:
 	virtual void BeginPlay() override;
 
-	//UPROPERTY(EditAnywhere, Category = "Laberinto")
-	//TSubclassOf<AGeneradorLaberinto> GeneradorLaberintoClass;
+	//AGeneradorLaberinto* GeneradorLaberintoInstancia;
 
-	//UPROPERTY(VisibleAnywhere, Category = "Laberinto")
-	AGeneradorLaberinto* GeneradorLaberintoInstancia;
-
-	ABonus* BonusInstancia;
+	//ABonus* BonusInstancia;
 
 public:
 	virtual void Tick(float DeltaTime) override;

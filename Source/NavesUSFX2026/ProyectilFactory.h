@@ -1,17 +1,13 @@
 #pragma once
 #include "CoreMinimal.h"
 
-// 1. INTERFAZ DE PRODUCTO (Según Refactoring Guru)
 class IProyectil {
 public:
-    // Destructor virtual para asegurar que la memoria se libere correctamente
     virtual ~IProyectil() {}
 
-    // Método que todos los proyectiles deben implementar
     virtual void EjecutarComportamiento() = 0;
 };
 
-// 2. PRODUCTOS CONCRETOS
 
 class ProyectilNormal : public IProyectil {
 public:
